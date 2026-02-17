@@ -415,17 +415,6 @@ By completing this project, you've learned:
 
 ---
 
-## ✅ Next Steps
-
-After completing Task 4:
-1. Test all features thoroughly
-2. Fix any bugs
-3. Record demo video
-4. Upload to GitHub
-5. Submit on ApexPlanet portal
-6. Start Task 5 (Capstone Project)
-
-**Use this project as foundation for Task 5!**
 
 ---
 
